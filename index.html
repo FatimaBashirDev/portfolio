@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fatima Bashir | AI automation for clinics</title>
+<meta name="claude:search" content="Portfolio of Fatima Bashir, a software engineering student with a sales background who builds AI automation workflows for clinics. Includes a live demo of an AI lead triage and auto-reply system for dental clinics, a case study with four bugs fixed, tools used and contact links. Similar to a freelancer or sales engineer portfolio.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F7FA;--surface:#FFFFFF;--ink:#0B1F3A;--text:#2B3A4F;--muted:#5B6B80;--accent:#1F4FD8;--accent-ink:#FFFFFF;--line:#DDE3EC;--band:#0B1F3A;--chip:#E8EEFD;--chip-ink:#1F4FD8;--warn:#8A4306;--warn-bg:#FFF1DC;--hd:"Manrope","Segoe UI",Arial,sans-serif;--bd:"Source Sans 3","Segoe UI",Arial,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#08121F;--surface:#0F1D31;--ink:#F1F5FB;--text:#C9D4E4;--muted:#93A3BA;--accent:#7BA1FF;--accent-ink:#08121F;--line:#1F3350;--band:#0C2140;--chip:#16294A;--chip-ink:#9DB8FF;--warn:#F5B76B;--warn-bg:#3B2A12;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#08121F;--surface:#0F1D31;--ink:#F1F5FB;--text:#C9D4E4;--muted:#93A3BA;--accent:#7BA1FF;--accent-ink:#08121F;--line:#1F3350;--band:#0C2140;--chip:#16294A;--chip-ink:#9DB8FF;--warn:#F5B76B;--warn-bg:#3B2A12;color-scheme:dark}
+*{box-sizing:border-box}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 18px/1.65 var(--bd);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--surface)}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{font:800 19px var(--hd);color:var(--ink);text-decoration:none}
+nav{display:flex;gap:22px;align-items:center}
+nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:16px}
+nav a:hover{color:var(--accent)}
+.btn{display:inline-block;padding:13px 24px;border-radius:10px;font:600 16px var(--bd);text-decoration:none;border:2px solid var(--accent);cursor:pointer}
+.btn.main{background:var(--accent);color:var(--accent-ink)}
+.btn.alt{background:transparent;color:var(--accent)}
+.btn.sm{padding:8px 16px;font-size:15px}
+.band{background:var(--band);color:#fff}
+.band .btn.main{background:#fff;color:#0B1F3A;border-color:#fff}
+.band .btn.alt{color:#fff;border-color:rgba(255,255,255,.55)}
+.band a:not(.btn){color:#BFD2FF}
+.hero{padding:72px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+h1{font:800 clamp(34px,5vw,54px)/1.08 var(--hd);letter-spacing:-.025em;margin:0 0 20px}
+h2{font:800 clamp(26px,3.3vw,36px)/1.15 var(--hd);letter-spacing:-.015em;color:var(--ink);margin:0 0 14px}
+h3{font:800 18px/1.3 var(--hd);color:var(--ink);margin:0 0 6px}
+.lede{font-size:20px;color:#C7D6EE;max-width:50ch;margin:0 0 30px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.fine{font-size:14.5px;color:#9FB4D6;margin:14px 0 0;max-width:50ch}
+.console{background:var(--surface);color:var(--text);border-radius:16px;padding:6px 20px 8px;box-shadow:0 18px 50px rgba(0,0,0,.28)}
+.console>p{margin:0;padding:14px 0 12px;font-size:14.5px;color:var(--muted);border-bottom:1px solid var(--line)}
+.msg{padding:16px 0;border-bottom:1px solid var(--line);animation:rise .5s ease both}
+.msg:last-child{border-bottom:0}
+.msg:nth-of-type(2){animation-delay:.2s}.msg:nth-of-type(3){animation-delay:.4s}.msg:nth-of-type(4){animation-delay:.6s}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.msg{animation:none}html{scroll-behavior:auto}}
+.said{font-weight:600;color:var(--ink);margin:0 0 8px;font-size:17px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 8px}
+.chip{font-size:13.5px;font-weight:600;padding:3px 11px;border-radius:99px;background:var(--chip);color:var(--chip-ink)}
+.chip.urgent{background:var(--warn-bg);color:var(--warn)}
+.reply{margin:0;font-size:15.5px;color:var(--muted);line-height:1.5}
+section{padding:80px 0}
+section+section{border-top:1px solid var(--line)}
+.sub{font-size:19px;color:var(--muted);max-width:62ch;margin:0 0 8px}
+.steps{list-style:none;counter-reset:s;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.steps li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px 20px 20px 70px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:20px;top:20px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font:800 15px/32px var(--hd);text-align:center}
+.steps b{display:block;color:var(--ink);font-weight:600}
+.steps span{font-size:16px;color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.est{background:var(--chip);color:var(--ink);border-radius:12px;padding:16px 18px;margin-top:18px;font-size:16.5px}
+.bugs{display:grid;gap:14px;margin-top:28px}
+.bug{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:18px 20px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.bug p{margin:0;font-size:16.5px}
+.bug b{display:block;font-size:14.5px;color:var(--muted);font-weight:600;margin-bottom:2px}
+.lesson{margin:28px 0 0;font-size:19px;color:var(--ink);font-weight:600;max-width:60ch}
+.stack{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.stack span{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 16px;font-weight:600;font-size:16px;color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:24px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px}
+.card p{margin:0;font-size:16.5px;color:var(--muted)}
+.contact{padding:72px 0}
+.contact h2{color:#fff}
+.contact p{color:#C7D6EE;max-width:52ch;margin:0 0 26px;font-size:19px}
+footer{padding:26px 0 40px;font-size:14.5px;color:var(--muted)}
+@media (max-width:860px){.hero .wrap,.two{grid-template-columns:1fr;gap:36px}.steps,.cards,.bug{grid-template-columns:1fr}.hero{padding:44px 0 52px}section{padding:56px 0}nav a:not(.btn){display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="#top">Fatima Bashir</a>
+<nav aria-label="Sections"><a href="#how">How it works</a><a href="#case">Case study</a><a href="#about">About</a><a class="btn main sm" id="navDemo" href="#case">Try the demo</a></nav></div></header>
+
+<main id="top">
+<div class="band hero"><div class="wrap">
+<div>
+<h1>AI that answers every clinic lead, so the front desk can focus on patients.</h1>
+<p class="lede">I’m Fatima Bashir. I build AI workflows that sort patient messages, reply safely in the patient’s language, and hand urgent cases to a real person.</p>
+<div class="btns"><a class="btn main" id="demoBtn" href="#case">Try the live demo</a><a class="btn alt" href="https://youtu.be/KveNGL3tC2o?si=msc44M_zJVDLrkaY" target="_blank" rel="noopener">Watch the demo video</a><a class="btn alt" href="#case">Read the case study</a></div>
+<p class="fine" id="demoNote">Demo only. Please don’t enter real names or medical details.</p>
+</div>
+<div class="console" role="group" aria-label="Sample messages from my demo">
+<p>Three sample messages from my demo, and what the system did with each.</p>
+<div class="msg"><p class="said">“I’d like to book an appointment for tomorrow at 3 PM.”</p><div class="chips"><span class="chip">Booking</span><span class="chip">Calendar event created</span></div><p class="reply">Thanks, we’ve noted your request for 3 PM. Our team will confirm availability shortly.</p></div>
+<div class="msg"><p class="said">“How much does a root canal cost?”</p><div class="chips"><span class="chip">Price</span><span class="chip">Follow-up email sent</span></div><p class="reply">The exact charges depend on a short checkup. Our reception will share the details.</p></div>
+<div class="msg"><p class="said">“I waited far too long at my last visit.”</p><div class="chips"><span class="chip urgent">Complaint</span><span class="chip urgent">Staff alerted, no auto follow-up</span></div><p class="reply">We’re sorry about the wait. A team member will contact you personally.</p></div>
+</div>
+</div></div>
+
+<section id="how"><div class="wrap">
+<h2>What happens after a patient sends a message</h2>
+<p class="sub">One workflow, from the first form to the follow-up email, with a person in the loop wherever it matters.</p>
+<ol class="steps">
+<li><b>The patient submits a form</b><span>Name, phone, email, message and an optional preferred time.</span></li>
+<li><b>AI labels the message</b><span>Booking, Price, Complaint or Other, judged from the message only.</span></li>
+<li><b>A reply is written for that type</b><span>In the patient’s language, with strict rules: no prices, no medical advice.</span></li>
+<li><b>The lead is saved</b><span>Type, reply and status go into one Google Sheet.</span></li>
+<li><b>Bookings reach the calendar</b><span>If the time is clear, an event is created. If not, a person reviews it.</span></li>
+<li><b>Staff are alerted</b><span>Complaints and bookings trigger an email to the front desk.</span></li>
+<li><b>A follow-up goes out</b><span>Booking and price leads get one. Complaints never do, because they need a person.</span></li>
+<li><b>I’m told if anything breaks</b><span>A separate error workflow emails me the exact step that failed.</span></li>
+</ol>
+<div class="stack" role="group" aria-label="Tools used"><span>n8n</span><span>Groq language models</span><span>Google Sheets</span><span>Google Calendar</span><span>Gmail</span></div>
+</div></section>
+
+<section id="case"><div class="wrap">
+<div class="two">
+<div><h2>The problem</h2><p>Dental clinics get appointment requests, price questions and complaints all day. Replies are slow, the front desk repeats the same answers, and an urgent complaint can get buried among routine messages.</p></div>
+<div><h2>The result so far</h2><p>This is a working demo, not a live clinic. In my tests every lead gets a reply, a sheet row and the right status without anyone touching it.</p>
+<div class="est"><b>An estimate, not a measurement:</b> at 20 leads a day and about 5 minutes per lead, this could save around 100 minutes of front desk time daily.</div></div>
+</div>
+<h2 style="margin-top:64px">Four bugs I found by testing, and how I fixed them</h2>
+<div class="bugs">
+<div class="bug"><div><b>What went wrong</b><p>The classifier labeled almost every lead as Booking, even price questions and complaints.</p></div><div><b>The fix</b><p>I had passed the preferred time to it. Now it sees only the patient’s message.</p></div></div>
+<div class="bug"><div><b>What went wrong</b><p>A reply quoted a price range the clinic never gave.</p></div><div><b>The fix</b><p>Every reply prompt now forbids any price, number or currency and points to the reception team.</p></div></div>
+<div class="bug"><div><b>What went wrong</b><p>A field name had a trailing space, so the AI never received the patient’s message and wrote a generic answer.</p></div><div><b>The fix</b><p>I corrected the reference and checked every reply step.</p></div></div>
+<div class="bug"><div><b>What went wrong</b><p>The status step matched text exactly, so a stray full stop or capital letter sent a lead to the wrong status.</p></div><div><b>The fix</b><p>The AI’s output is now cleaned before the status is decided.</p></div></div>
+</div>
+<p class="sub" style="margin-top:24px">See what the system saved: <a href="https://docs.google.com/spreadsheets/d/1g34EyUbIu31zy6e4Ib_irWiqH6M-gM9qnPtnGh6j8kU/edit?usp=sharing" target="_blank" rel="noopener">open the demo lead sheet</a> (demo data only).</p>
+<p class="lesson">What I learned: give AI only the data it needs for its one job, and test it with messy, real messages.</p>
+</div></section>
+
+<section id="about"><div class="wrap">
+<div class="two">
+<div><h2>Sales mindset, technical hands</h2><p>I’ve done outreach and lead generation on Upwork, so I think about leads the way a clinic owner does: every slow reply is a lost patient. I’m also a software engineering student who builds with Next.js, n8n and LLM APIs.</p></div>
+<div><h2>Experience</h2>
+<div class="card"><h3>Front-end AI Engineering Intern, FlyRank AI</h3><p>Remote, June to August 2026. Worked on Next.js and AI workflow assignments.</p></div></div>
+</div>
+</div></section>
+</main>
+
+<div class="band contact"><div class="wrap">
+<h2>Let’s talk about your clinic’s leads</h2>
+<p>If your team answers the same messages every day, I’d like to hear how it works today.</p>
+<p>Write to <b>fatihere75@gmail.com</b> <button class="btn alt sm" id="copyMail" type="button">Copy email</button></p>
+<div class="btns"><a class="btn main" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=fatihere75@gmail.com&amp;su=Hello%20Fatima" target="_blank" rel="noopener">Email me on Gmail</a><a class="btn alt" href="https://linkedin.com/in/fatima-bashir-b9a538346">LinkedIn</a><a class="btn alt" href="https://github.com/FatimaBashirDev">GitHub</a></div>
+</div></div>
+<footer><div class="wrap">Fatima Bashir, Faisalabad, Pakistan. Open to remote sales roles and AI automation projects.</div></footer>
+<script>
+(function(){
+var DEMO_URL="https://fatimabashir.app.n8n.cloud/form/f9ebed18-9dd6-4cf3-9be0-494db30f1bc4";
+["demoBtn","navDemo"].forEach(function(id){var a=document.getElementById(id);if(a&&DEMO_URL){a.href=DEMO_URL;a.target="_blank";a.rel="noopener"}});
+var c=document.getElementById("copyMail");if(c){c.addEventListener("click",function(){var m="fatihere75@gmail.com";if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(m).then(function(){c.textContent="Copied"},function(){c.textContent="Select the email above"})}else{c.textContent="Select the email above"}})}
+})();
+</script>
+</body>
+</html>
